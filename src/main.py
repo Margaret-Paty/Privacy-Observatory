@@ -1,5 +1,5 @@
 from crawler import inspect_page 
-url = "https://wikipedia.com" 
+url = "https://drive.google.com" 
 
 def main(): 
     requests = inspect_page(url) 
