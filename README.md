@@ -6,15 +6,18 @@ The purpose of this project is ultimately be able to measure the privacy level o
 
 ## Current Functionality
 
-Currently, this project has the functionality to collect and report the requests and responses sent and received from a given URL the user selects. 
+Currently, this project has the functionality to collect and report the requests and responses sent and received from a given URL the user selects. It then saves all of the requests from a crawl into a csv file so that they can be examined.
 
 ## Project Structure
 
 ```text
 src/
+    models/
+        request.py
+    storage/
+        csv_storage.py
     crawler.py
     main.py
-    models.py
     parser.py
     utils.py
 ```
@@ -22,7 +25,8 @@ src/
 ## Module | Purpose
 - crawler.py | contains the functions that inspect and collect data on web pages
 - main.py | selects the URL and puts all functionality together
-- models.py | contains data models and classes for information collected from pages
+- models/ | contains data models and classes for information collected from pages
+- storage/ | contains files that allow data from crawls to be stored
 - parser.py | contains functions used for dealing with URLs
 - utils.py | contains general helper functions
 

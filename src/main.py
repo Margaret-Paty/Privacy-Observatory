@@ -1,10 +1,12 @@
-from crawler import inspect_page 
+from src.crawler import inspect_page 
+from src.storage.csv_storage import store_requests
 url = "https://drive.google.com" 
 
 def main(): 
     requests = inspect_page(url) 
-    for request in requests: 
-        print(request) 
+    store_requests(requests, url)
+    print("done")
+
 
 if __name__ == "__main__": 
     main()

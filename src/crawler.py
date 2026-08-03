@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
-from models import RequestData
-import parser
+from src.models.request import RequestData
+import src.parser as parser
 # This file is all the methods to actually examine what is going on any given webpage
 
 # sets up listeners
